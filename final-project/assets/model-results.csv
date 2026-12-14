@@ -1,0 +1,17 @@
+model,family,baseline_fid,abandon_fid,reported_delta_fid,movement_shift_pooled_sd
+EMA · β=0,blend,6.51,7.22,0.72,0
+β=0.25,blend,7.1,7.27,0.17,0.02
+β=0.5,blend,8.51,8.04,-0.47,0.05
+β=0.75,blend,10.95,9.74,-1.21,0.11
+Raw · β=1,blend,14.88,12.81,-2.07,0.19
+β=1.25,blend,21.1,18.34,-2.76,0.29
+β=1.5,blend,30.87,27.58,-3.28,0.41
+7-bit,quant,11.29,9.92,-1.37,0.46
+6-bit,quant,45.15,46.22,1.08,-0.4
+5-bit,quant,84.59,93.52,8.93,-1.07
+Noise s=1,noise,15.78,16.7,0.93,-0.63
+Noise s=1.5,noise,28.08,29.09,1.01,-0.92
+Noise s=1.5 · seed 2,noise,37.1,43.94,6.84,-1.4
+Noise s=2,noise,48.72,50.69,1.97,-1.18
+Noise s=1.5 · late,noise,10.67,11.09,0.42,-0.14
+Fine-tuned · held out,held,9.99,11.1,1.11,0.27

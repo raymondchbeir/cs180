@@ -1,0 +1,12 @@
+sample_count,method,nfe_per_output,fid
+50000,DPM-Solver++ 20 steps,20,13
+50000,DPM-Solver++ 24 steps,24,12.69
+50000,Abandon largest fifth,23.66,10.9
+10000,DPM-Solver++ 20 steps,20,14.88
+10000,DPM-Solver++ 24 steps,24,14.6
+10000,Stochastic DPM-Solver++ 24 steps,24,13.51
+10000,Random abandonment,23.78,15.01
+10000,Abandon largest fifth,23.66,12.81
+10000,Abandon keep 70%,26.2,12.53
+10000,Abandon at t=86,23.21,13.45
+10000,Density-ratio rule,27.67,12.85
